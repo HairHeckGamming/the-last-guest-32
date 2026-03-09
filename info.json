@@ -1,0 +1,14 @@
+{
+  "w": 1280,
+  "h": 720,
+  "fps": 30,
+  "frames_per_chunk": 48,
+  "total_chunks": 3351,
+  "time_start": "02:00:27",
+  "time_end": "02:03:14",
+  "processing_time": "00:02:47",
+  "chunk_start": 3100,
+  "chunk_end": 3199,
+  "chunk_count": 100,
+  "size": "1713.11 MB"
+}
